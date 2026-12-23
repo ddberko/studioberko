@@ -1,0 +1,70 @@
+/* Site du jeu — Studio Berko. Polices du jeu (licence OFL), hébergées ici : aucune requête vers l'extérieur. */
+@font-face{font-family:Titre;src:url(polices/cormorant-garamond-latin-600-italic.woff2) format("woff2");font-style:italic;font-weight:600;font-display:swap}
+@font-face{font-family:Texte;src:url(polices/alegreya-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Texte;src:url(polices/alegreya-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light;--fond:#fdfdfb;--encre:#1d2440;--doux:#4d5675;--indigo:#22397c;--nuit:#172552;--ciel:#cfe6f5;--verm:#c8402c;--trait:#d9dfeb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:1rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fond);color:var(--encre);font:1.125rem/1.6 Texte,Georgia,serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Titre,Georgia,serif;font-style:italic;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.1rem,5vw,3.25rem)}h3{font-size:1.75rem}
+p{margin:.8rem 0 0;max-width:36rem;text-wrap:pretty}
+a{color:var(--indigo);text-underline-offset:.18em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--verm);outline-offset:3px;border-radius:.3rem}
+.bande{padding:clamp(3rem,7vw,6rem) max(5vw,env(safe-area-inset-right,0px),1.1rem) clamp(3rem,7vw,6rem) max(5vw,env(safe-area-inset-left,0px),1.1rem)}
+.large{max-width:77rem;margin-inline:auto}
+.bouton{display:inline-flex;align-items:center;min-height:3.1rem;padding:.5rem 1.5rem;border-radius:2rem;background:var(--verm);color:#fff;font-weight:700;text-decoration:none}
+.bouton:hover{background:#ad3322}.bouton.clair{background:#fff;color:var(--encre)}.bouton.clair:hover{background:var(--ciel)}
+.attente{display:inline-flex;align-items:center;min-height:3.1rem;padding:.5rem 1.5rem;border-radius:2rem;border:2px solid #fff;color:#fff;font-weight:700}
+
+.haut{position:relative;display:grid;min-height:min(46rem,92svh);color:#fff;background:#4b87c4;isolation:isolate}
+.haut>picture{position:absolute;inset:0;z-index:-1}.haut>picture img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.haut>picture::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,38,90,.7),rgba(20,38,90,.34) 34%,rgba(20,38,90,0) 56%),linear-gradient(180deg,rgba(20,38,90,.45),rgba(20,38,90,0) 18%)}
+.haut nav{display:flex;flex-wrap:wrap;gap:.2rem 1.5rem;align-items:center;padding:1rem max(5vw,1.1rem);align-self:start}
+.haut nav a{color:#fff;text-decoration:none;padding:.6rem 0}.haut nav a:hover{text-decoration:underline}.haut nav b{margin-right:auto}
+.haut .mots{align-self:end;padding:2rem max(5vw,1.1rem) clamp(2.5rem,6vw,4.5rem)}
+.haut h1{font-size:clamp(3.4rem,10.5vw,7.5rem);line-height:.88}
+.haut p{font-size:1.3rem;line-height:1.45;max-width:31rem;margin-top:1.1rem}
+.gestes{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+
+.recit{background:var(--ciel)}.recit .large{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:1.5rem 4rem;align-items:start}
+.recit p{font-size:1.25rem}.recit p:first-child{margin-top:0}
+
+.vues{display:grid;gap:clamp(2.5rem,6vw,5rem)}
+.vue{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:1.5rem 3rem;align-items:center}
+.vue:nth-child(even) img{order:2}.vue img{border-radius:1rem;width:100%;aspect-ratio:16/9;object-fit:cover}
+
+.livres{background:var(--nuit);color:#f3f6ff}.livres a{color:#fff}
+.livres ol{list-style:none;margin:2.5rem 0 0;padding:0}
+.livres li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) minmax(0,2.4fr);gap:.4rem 2.5rem;padding:1.6rem 0;border-top:1px solid #44558f;align-items:baseline}
+.livres li p{margin:0}.livres h3{font-size:2.1rem}.livres .prix{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}.livres .prix small{display:block;font-weight:400;font-size:1rem;color:#c3cdec}
+.livres .note{color:#c3cdec;border-top:1px solid #44558f;padding-top:1.4rem;margin:0;max-width:none}
+
+.sur{background:var(--fond)}.sur ul{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.4rem 2.5rem}
+.sur li b{display:block;font-size:1.2rem}
+
+.essai{position:relative;color:#fff;background:#3b2f63;isolation:isolate;padding-block:clamp(5rem,14vw,11rem)}
+.essai>picture{position:absolute;inset:0;z-index:-1}.essai>picture img{width:100%;height:100%;object-fit:cover}
+.essai>picture::after{content:"";position:absolute;inset:0;background:rgba(38,26,72,.42)}
+.essai p{font-size:1.2rem}
+
+footer{background:var(--nuit);color:#c3cdec;padding:2.2rem max(5vw,1.1rem);font-size:1rem}
+footer .large{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;align-items:center}footer b{color:#fff;margin-right:auto}footer a{color:#fff;padding:.5rem 0}
+
+/* pages de texte */
+.page header{background:var(--ciel);padding:1rem max(5vw,1.1rem) 2.6rem}.page header a{color:var(--encre);font-weight:700;text-decoration:none;display:inline-block;padding:.6rem 0}.page header a:hover{text-decoration:underline}
+.page header h1{font-size:clamp(2.6rem,7vw,4rem);margin-top:1.4rem}.page header div,.page main{max-width:44rem;margin-inline:auto}
+.page main{padding:2rem max(5vw,1.1rem) 4rem;box-sizing:content-box}.page header{padding-inline:max(5vw,1.1rem)}
+.page h2{font-size:1.7rem;margin-top:2.4rem}.page p{max-width:none}.page .date{color:var(--doux)}
+.manque{background:#ffe08a;color:#3a2a00;padding:.05em .35em;border-radius:.25em}
+
+@media(max-width:760px){
+ .haut{display:flex;flex-direction:column;min-height:0;background:var(--nuit)}
+ .haut>picture{position:static;order:-1}.haut>picture img{height:auto;aspect-ratio:1/1;object-position:35% 50%}.haut>picture::after{content:none}
+ .haut nav{order:2;padding-block:.2rem 1.4rem;font-size:1.05rem}.haut nav b{flex-basis:100%}
+ .haut .mots{align-self:stretch;padding-block:1.6rem 1.4rem}.haut h1{font-size:clamp(3.6rem,19vw,5.5rem)}
+ .recit .large,.vue{grid-template-columns:minmax(0,1fr)}.vue:nth-child(even) img{order:0}
+ .livres li{grid-template-columns:minmax(0,1fr) auto}.livres li p{grid-column:1/-1;grid-row:2}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
