@@ -95,7 +95,7 @@ h2 { font-size: clamp(2.3rem, 1.5rem + 3.1vw, 4.6rem); margin: .3em 0 .42em; }
 .livres h2 { padding: 0 var(--marge); }
 .livres > .traits { margin: 0 auto clamp(30px, 4vw, 70px); }
 .livres ol { list-style: none; padding: 0 var(--marge); display: grid; grid-template-columns: repeat(3, minmax(0, 340px)); justify-content: center; gap: 40px clamp(28px, 6vw, 110px); }
-.livres li { display: flex; flex-direction: column; } .livres .prix { margin-top: auto; padding-top: .7em; }
+.livres li { display: flex; flex-direction: column; } .livres .duree { margin-top: auto; padding-top: .7em; }
 .livre { position: relative; margin: 0 auto; width: min(100%, 320px); aspect-ratio: 62 / 86; border-radius: 2px 5px 5px 2px; background: var(--indigo); box-shadow: 2px 1px 0 #EADDBD, 4px 2px 0 #CDBB94, 6px 3px 0 #F3E8CC, 8px 4px 0 #C9B78F, 10px 5px 0 #EFE2C2, 12px 6px 0 #6d5a48, 22px 26px 34px rgba(70, 44, 26, .42); transition: transform .4s cubic-bezier(.2, .8, .3, 1); }
 .l-vent .livre { transform: rotate(-1.6deg); } .l-calme .livre { transform: translateY(10px) rotate(.5deg); } .l-maree .livre { transform: rotate(1.7deg); }
 li:hover .livre { transform: translateY(-8px); }
@@ -109,7 +109,7 @@ li:hover .livre { transform: translateY(-8px); }
 .etiquette span { writing-mode: vertical-rl; font: italic 600 1.32rem/1 var(--titre); white-space: nowrap; }
 .livres h3 { font-size: clamp(2rem, 2.6vw, 2.7rem); margin: 34px 0 .25em; }
 .livres li p { max-width: 19em; margin: 0 auto; line-height: 1.42; text-wrap: balance; }
-.prix b { font-size: 1.5em; color: var(--vermillon); } .prix span { display: block; color: var(--encre2); }
+.duree b { font-size: 1.5em; color: var(--vermillon); } .duree span { display: block; color: var(--encre2); }
 .note { margin: 44px auto 0; padding: 0 var(--marge); color: var(--encre2); }
 .gens { width: 100%; height: auto; margin-top: clamp(-90px, -4vw, -10px); -webkit-mask: linear-gradient(transparent, #000 27%); mask: linear-gradient(transparent, #000 27%); }
 
